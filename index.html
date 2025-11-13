@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfólio de Andrêina Lopes - Analista de Dados em formação, apaixonada por telemetria e insights a partir de dados.">
+  <meta name="author" content="Andrêina Lopes">
+  <title>Andrêina Lopes | Analista de Dados & Telemetria</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0b0b;
+      --card: #1f1f1f;
+      --muted: #cfcfcf;
+      --accent: #FF6F00;
+      --glass: rgba(255,255,255,0.03);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #070707 0%, #0f0f0f 100%);
+      color: var(--muted);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      scroll-behavior:smooth;
+    }
+
+    /* Navbar */
+    .navbar{background:transparent; backdrop-filter: blur(8px); padding:1rem 0;}
+    .navbar-brand{color:var(--accent) !important; font-weight:700;}
+    .nav-link{color:var(--accent) !important; font-weight:600;}
+    .nav-link:hover{letter-spacing:1px; text-decoration:underline}
+    .navbar-toggler{border-color:var(--accent)}
+    .navbar-toggler-icon{background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23FF6F00' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 111, 0, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");}
+
+    /* Hero */
+    .hero{
+      min-height:76vh;
+      display:flex; align-items:center; justify-content:center; text-align:center;
+      padding:80px 16px;
+      background: linear-gradient(180deg, rgba(255,111,0,0.03), rgba(0,0,0,0.18));
+    }
+    .hero .boxed{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.005));
+      border-radius:16px; padding:36px; max-width:980px; width:100%;
+      border:1px solid rgba(255,111,0,0.06);
+      box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+    }
+    .hero h1{font-size:2.6rem; margin:0; color:#fff}
+    .hero p{color:var(--muted); margin-top:10px}
+    .hero .actions{margin-top:18px}
+
+    section{padding:72px 0}
+
+    .card-custom{background:var(--card); border:none; border-radius:12px; padding:18px}
+
+    /* Skills badges */
+    .skill{display:inline-block; padding:8px 12px; border-radius:999px; font-weight:600; margin:6px 6px;
+      background:linear-gradient(180deg,var(--glass), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,111,0,0.04); color:var(--muted)
+    }
+
+    /* Projects grid */
+    .projects .card{background:linear-gradient(180deg,#141414,#1e1e1e); border:1px solid rgba(255,111,0,0.06)}
+    .projects .card .card-body p{color:#cfcfcf}
+
+    /* Modal image */
+    .modal-body img{max-height:70vh; width:auto; display:inline-block;}
+
+    /* Footer */
+    footer{padding:28px 0; background:#070707; color:#9a9a9a}
+
+    /* Utilities */
+    .muted{color:#bdbdbd}
+    a.btn-warning{background:var(--accent); border:none}
+    a.btn-warning:hover{background:#e65c00}
+    .text-accent{color:var(--accent)}
+
+    @media (min-width:768px){
+      .hero h1{font-size:3.2rem}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Andrêina Lopes</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav align-items-center gap-3">
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="boxed mx-auto text-center">
+      <h1>Oi! Eu sou a Andrêina Lopes</h1>
+      <p class="fs-5">Estudante de Engenharia de Software focada em Análise de Dados e Telemetria</p>
+      <div class="actions">
+        <a href="#projetos" class="btn btn-warning me-2">Ver projetos</a>
+        <a href="#contato" class="btn btn-outline-light">Contato</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-8">
+        <h2 class="text-accent">Sobre mim</h2>
+        <p class="muted">Sou estudante de Engenharia de Software e tenho uma queda por números que contam histórias. Minha praia é transformar dados brutos em insights acionáveis, seja com visualizações, scripts em Python ou painéis interativos.</p>
+        <p class="mt-3">Além da faculdade, estudo telemetria por hobby: analiso dados de voltas, comportamento de aceleração e frenagem para entender performance. Gosto de unir curiosidade e técnica para gerar resultados práticos.</p>
+      </div>
+      <div class="col-12 col-md-4 text-md-end">
+        <div class="card-custom">
+          <h6 class="text-accent mb-1">Dados</h6>
+          <p class="mb-1"><strong>Nome:</strong> Andrêina Lopes</p>
+          <p class="mb-1"><strong>Área:</strong> Análise de Dados & Telemetria</p>
+          <p class="mb-0"><strong>Local:</strong> Brasil</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades" style="background:#0b0b0b;">
+  <div class="container text-center">
+    <h2 class="text-accent">Habilidades</h2>
+    <p class="muted">Principais ferramentas e competências</p>
+    <div class="mt-4">
+      <span class="skill">Python</span>
+      <span class="skill">Pandas</span>
+      <span class="skill">NumPy</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Power BI</span>
+      <span class="skill">Excel</span>
+      <span class="skill">Visualização de Dados</span>
+      <span class="skill">FastF1 / Telemetria</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" class="projects">
+  <div class="container">
+    <h2 class="text-accent text-center mb-4">Projetos</h2>
+    <div class="row g-4">
+      <!-- Fanpage -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title text-accent">Fanpage do Max Verstappen</h5>
+            <p class="card-text muted">Projeto pessoal em HTML/CSS/Bootstrap com foco em UI e responsividade demonstra versatilidade além da análise de dados.</p>
+            <div class="mt-3">
+              <a href="https://dxynv0706.github.io/fanpage-responsiva/" target="_blank" rel="noopener noreferrer" class="btn btn-warning btn-sm" title="Abrir fanpage">Ver projeto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Telemetria (abre modal) -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-3 h-100">
+          <div class="card-body text-center">
+            <h5 class="card-title text-accent">Análise de Telemetria – Fórmula 1</h5>
+            <p class="card-text muted">Estudo pessoal com Python e FastF1: visualização de throttle, brake, DRS e marchas durante uma volta. Insight sobre desempenho por setor.</p>
+            <div class="mt-3">
+              <button type="button" class="btn btn-warning btn-sm" data-bs-toggle="modal" data-bs-target="#telemetriaModal">
+                Ver análise
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Modal Telemetria -->
+<div class="modal fade" id="telemetriaModal" tabindex="-1" aria-labelledby="telemetriaModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content bg-dark text-light border border-warning">
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-accent" id="telemetriaModalLabel">Análise de Telemetria – Fórmula 1</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body text-center">
+        <!-- imagem grande adaptável -->
+        <img src="img/telemetria.jpg" alt="Análise de Telemetria – Fórmula 1" class="img-fluid rounded shadow">
+      </div>
+      <div class="modal-footer border-0 justify-content-center">
+        <button type="button" class="btn btn-outline-warning" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FRASE / ASSINATURA -->
+<section style="text-align:center;padding:48px 0;background:#080808;color:#bbb;">
+  <p class="fst-italic">“Transformar dados em histórias que fazem sentido.”</p>
+  <p class="mb-0"> Andrêina Lopes</p>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="background:#111;">
+  <div class="container text-center">
+    <h2 class="text-accent mb-3">Contato</h2>
+    <p class="muted">Quer trocar uma ideia sobre dados, telemetria ou projetos? Me chama!</p>
+    <a href="mailto:deyna.scott13@gmail.com" class="btn btn-warning me-2">Enviar e-mail</a>
+    <a href="https://www.linkedin.com/in/andr%C3%AAina-alves-lopes-4865202a0" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn</a>
+    <div class="mt-4 muted">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container text-center">
+    <small>© 2025 Andrêina Lopes — Analista de Dados em formação</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
